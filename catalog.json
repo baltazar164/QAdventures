@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2026-11-29T03:23:04Z",
+  "refreshed_at": "2026-11-29T09:22:50Z",
   "currency": "PHP",
   "categories": [
     {
@@ -240,8 +240,8 @@
       ],
       "colors": [
         {
-          "name": "BLACK",
-          "hex": "#000000"
+          "name": "GRAY",
+          "hex": "#979595"
         }
       ],
       "overview": "",
