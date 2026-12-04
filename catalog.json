@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2026-12-04T03:23:01Z",
+  "refreshed_at": "2026-12-04T12:22:48Z",
   "currency": "PHP",
   "categories": [
     {
@@ -48,6 +48,11 @@
       "id": 3,
       "name": "Oslob",
       "price": 1500
+    },
+    {
+      "id": 4,
+      "name": "Moalboal",
+      "price": 2000
     }
   ],
   "whatsapp": "639432458562",
