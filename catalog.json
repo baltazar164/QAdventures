@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2026-12-10T03:23:24Z",
+  "refreshed_at": "2026-12-10T06:22:57Z",
   "currency": "PHP",
   "categories": [
     {
@@ -214,8 +214,8 @@
       ],
       "colors": [
         {
-          "name": "Black",
-          "hex": "#1F1B18"
+          "name": "BLACK",
+          "hex": "#121212"
         }
       ],
       "overview": "",
@@ -276,8 +276,8 @@
       ],
       "colors": [
         {
-          "name": "Black",
-          "hex": "#1F1B18"
+          "name": "BLACK",
+          "hex": "#121212"
         }
       ],
       "overview": "",
@@ -307,8 +307,8 @@
       ],
       "colors": [
         {
-          "name": "Black",
-          "hex": "#1F1B18"
+          "name": "BLACK",
+          "hex": "#121212"
         },
         {
           "name": "White",
@@ -354,8 +354,8 @@
       ],
       "colors": [
         {
-          "name": "Black",
-          "hex": "#1F1B18"
+          "name": "BLACK",
+          "hex": "#121212"
         },
         {
           "name": "Green",
@@ -487,8 +487,8 @@
       "specs": [],
       "colors": [
         {
-          "name": "Black",
-          "hex": "#1F1B18"
+          "name": "BLACK",
+          "hex": "#121212"
         },
         {
           "name": "White",
