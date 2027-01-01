@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2027-01-01T06:23:04Z",
+  "refreshed_at": "2027-01-01T09:23:19Z",
   "currency": "PHP",
   "categories": [
     {
@@ -546,6 +546,32 @@
       ],
       "card_photo": "images/catalog/card-toyotavios.jpg?v=c62e97c",
       "card_photo_src": "https://api.cebuscooterrental.com/web/image/qa.catalog.image/94/image_512?unique=20260925100014"
+    },
+    {
+      "id": "hondaadv160abs",
+      "name": "Honda Honda ADV 160 ABS",
+      "cc": "160cc",
+      "cat": "adventure",
+      "price": 950,
+      "weekly": 5985,
+      "monthly": 21280,
+      "tag": "",
+      "badge": "",
+      "specs": [],
+      "colors": [
+        {
+          "name": "Green",
+          "hex": "#3E7A5E"
+        }
+      ],
+      "overview": "",
+      "pros": [],
+      "cons": [],
+      "photos": [
+        "images/catalog/bike-hondaadv160abs-1.jpg?v=38901ac"
+      ],
+      "card_photo": "images/catalog/card-hondaadv160abs.jpg?v=4a3bac4",
+      "card_photo_src": "https://api.cebuscooterrental.com/web/image/qa.catalog.image/98/image_512?unique=20270101072525"
     }
   ]
 }
