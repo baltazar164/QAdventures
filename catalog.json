@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2027-01-01T03:23:15Z",
+  "refreshed_at": "2027-01-01T06:23:04Z",
   "currency": "PHP",
   "categories": [
     {
@@ -270,9 +270,9 @@
       "name": "Suzuki Burgman 125 EX",
       "cc": "125cc",
       "cat": "scooter",
-      "price": 650,
-      "weekly": 4095,
-      "monthly": 14560,
+      "price": 700,
+      "weekly": 4410,
+      "monthly": 15680,
       "tag": "Comfortable maxi-style ride",
       "badge": "",
       "specs": [
@@ -458,9 +458,9 @@
       "name": "Suzuki V-Strom 250",
       "cc": "250cc",
       "cat": "adventure",
-      "price": 1300,
-      "weekly": 8190,
-      "monthly": 29120,
+      "price": 1400,
+      "weekly": 8820,
+      "monthly": 31360,
       "tag": "Go anywhere, ride all day",
       "badge": "Featured",
       "specs": [
