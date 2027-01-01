@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2027-01-01T09:23:19Z",
+  "refreshed_at": "2027-01-01T15:23:10Z",
   "currency": "PHP",
   "categories": [
     {
@@ -214,8 +214,8 @@
       ],
       "colors": [
         {
-          "name": "BLACK",
-          "hex": "#121212"
+          "name": "BROWN",
+          "hex": "#7d5454"
         }
       ],
       "overview": "",
@@ -245,8 +245,8 @@
       ],
       "colors": [
         {
-          "name": "BLACK",
-          "hex": "#121212"
+          "name": "BROWN",
+          "hex": "#7d5454"
         },
         {
           "name": "GRAY",
@@ -280,8 +280,12 @@
       ],
       "colors": [
         {
-          "name": "BLACK",
-          "hex": "#121212"
+          "name": "BROWN",
+          "hex": "#7d5454"
+        },
+        {
+          "name": "METALIC BROWN",
+          "hex": "#888888"
         }
       ],
       "overview": "",
@@ -311,20 +315,20 @@
       ],
       "colors": [
         {
-          "name": "BLACK",
-          "hex": "#121212"
+          "name": "BROWN",
+          "hex": "#7d5454"
         },
         {
           "name": "Brown",
           "hex": "#8A6A4B"
         },
         {
-          "name": "White",
-          "hex": "#F2EFE9"
+          "name": "WHITE BLUE",
+          "hex": "#888888"
         },
         {
-          "name": "White/Blue",
-          "hex": "#888888"
+          "name": "White",
+          "hex": "#F2EFE9"
         }
       ],
       "overview": "The Honda Click 125i is an excellent choice for city riding. Its slim, agile design makes it perfect for navigating heavy traffic and tight urban spaces.",
@@ -362,15 +366,15 @@
       ],
       "colors": [
         {
-          "name": "BLACK",
-          "hex": "#121212"
-        },
-        {
-          "name": "Blue",
+          "name": "BLUE",
           "hex": "#2E5C8A"
         },
         {
-          "name": "Green",
+          "name": "BROWN",
+          "hex": "#7d5454"
+        },
+        {
+          "name": "MATTE GREEN",
           "hex": "#3E7A5E"
         }
       ],
@@ -437,7 +441,7 @@
       ],
       "colors": [
         {
-          "name": "Red",
+          "name": "RED",
           "hex": "#C0392B"
         }
       ],
@@ -470,7 +474,7 @@
       ],
       "colors": [
         {
-          "name": "Yellow",
+          "name": "YELLOW",
           "hex": "#E8B93C"
         }
       ],
@@ -499,8 +503,8 @@
       "specs": [],
       "colors": [
         {
-          "name": "BLACK",
-          "hex": "#121212"
+          "name": "BROWN",
+          "hex": "#7d5454"
         },
         {
           "name": "White",
@@ -532,7 +536,7 @@
       "specs": [],
       "colors": [
         {
-          "name": "Metalic Blue",
+          "name": "METALIC BLUE",
           "hex": "#888888"
         }
       ],
@@ -548,8 +552,8 @@
       "card_photo_src": "https://api.cebuscooterrental.com/web/image/qa.catalog.image/94/image_512?unique=20260925100014"
     },
     {
-      "id": "hondaadv160abs",
-      "name": "Honda Honda ADV 160 ABS",
+      "id": "hondaadv160abs-2",
+      "name": "Honda HONDA ADV160 ABS",
       "cc": "160cc",
       "cat": "adventure",
       "price": 950,
@@ -560,7 +564,7 @@
       "specs": [],
       "colors": [
         {
-          "name": "Green",
+          "name": "MATTE GREEN",
           "hex": "#3E7A5E"
         }
       ],
@@ -568,10 +572,11 @@
       "pros": [],
       "cons": [],
       "photos": [
-        "images/catalog/bike-hondaadv160abs-1.jpg?v=38901ac"
+        "images/catalog/bike-hondaadv160abs2-1.jpg?v=aee4c87",
+        "images/catalog/bike-hondaadv160abs2-2.jpg?v=6c12c87"
       ],
-      "card_photo": "images/catalog/card-hondaadv160abs.jpg?v=4a3bac4",
-      "card_photo_src": "https://api.cebuscooterrental.com/web/image/qa.catalog.image/98/image_512?unique=20270101072525"
+      "card_photo": "images/catalog/card-hondaadv160abs2.jpg?v=b71f85f",
+      "card_photo_src": "https://api.cebuscooterrental.com/web/image/qa.catalog.image/99/image_512?unique=20270101123023"
     }
   ]
 }
